@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T00:33:06.083Z",
+  "updatedAt": "2026-12-15T02:24:33.175Z",
   "articles": [
+    {
+      "id": "art_ec7191e139b5f962",
+      "slug": "post-20261215",
+      "title": "中小学生学习信息学竞赛的好网站",
+      "excerpt": "还在发愁孩子编程无从起步？ 选对平台，少走数年弯路！算法狮学院专注青少年信息学编程教育，提供完整一站式编程学习解决方案。 ✅全阶段学习路径：编程启蒙、Python、C++ 算法竞赛全覆盖 ✅竞赛完整配套：GESP、CSP‑J/S、NOIP、",
+      "date": "2026-12-15",
+      "tags": [],
+      "published": true,
+      "content": "还在发愁孩子编程无从起步？\n选对平台，少走数年弯路！**算法狮学院**专注青少年信息学编程教育，提供完整一站式编程学习解决方案。\n\n✅全阶段学习路径：编程启蒙、Python、C++ 算法竞赛全覆盖\n✅竞赛完整配套：GESP、CSP‑J/S、NOIP、USACO 真题题库、在线测评、模拟赛训练[有道小图灵](https://icode.youdao.com/?Pdt=jpkWeb&f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiI1MWNmYWJlYzFiZGE4MWEzLTIwNWFiMWRmYzQ1ODBlZDEifQ%3D%3D&inLoc=home&keyfrom=about.youdao)\n✅浓厚竞赛学习氛围，错题本、刷题统计、排行榜激励孩子主动练习\n✅对接白名单竞赛，助力科技特长生、强基计划、综合评价升学路径\n\n不管是零基础入门，还是备战信奥赛事，在这里都能找到适合孩子的训练方案。\n👉算法狮学院，让算法为刃，逻辑为锋，助力孩子驰骋编程赛场！\n🌐访问：[http://www.algolion.cn](http://www.algolion.cn)",
+      "readingMinutes": 1,
+      "createdAt": "2026-12-15T02:24:33.173Z",
+      "updatedAt": "2026-12-15T02:24:33.173Z"
+    },
     {
       "id": "art_purestatic",
       "slug": "pure-static",
