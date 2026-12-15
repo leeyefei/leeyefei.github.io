@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" >
+
+<title>写作者的三种低成本记录系统 | 日照骑行者</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+<link rel="shortcut icon" href="https://leeyefei.github.io/favicon.ico?v=1661091407159">
+<link rel="stylesheet" href="https://leeyefei.github.io/styles/main.css">
+
+  
+    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css" />
+  
+
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+
+
+    <meta name="description" content="灵感、素材和成稿是三种完全不同的东西，混在一个目录里就会互相淹没。这是我用了三年、只靠三个纯文本文件就跑起来的记录体系。">
+    <meta name="keywords" content="写作" />
+  </head>
+  <body>
+    <div id="app" class="main">
+
+      <div class="sidebar" :class="{ 'full-height': menuVisible }">
+  <div class="top-container" data-aos="fade-right">
+    <div class="top-header-container">
+      <a class="site-title-container" href="https://leeyefei.github.io">
+        <img src="https://leeyefei.github.io/images/avatar.png?v=1661091407159" class="site-logo">
+        <h1 class="site-title">日照骑行者</h1>
+      </a>
+      <div class="menu-btn" @click="menuVisible = !menuVisible">
+        <div class="line"></div>
+      </div>
+    </div>
+    <div>
+          <a href="/" class="site-nav">首页</a>
+          <a href="/archives" class="site-nav">归档</a>
+          <a href="/tags" class="site-nav">标签</a>
+          <a href="/post/about" class="site-nav">关于</a>
+    </div>
+  </div>
+  <div class="bottom-container" data-aos="flip-up" data-aos-offset="0">
+    <div class="social-container">
+          <a class="social-link" href="https://leeyefei.github.io" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a class="social-link" href="https://twitter.com/leeyefei" target="_blank">
+            <i class="fab fa-twitter"></i>
+          </a>
+    </div>
+    <div class="site-description">
+      一个爱好骑行的科技粉
+    </div>
+    <div class="site-footer">
+      Powered by <a href="https://leeyefei.github.io" target="_blank">leeyefei</a> | <a class="rss" href="https://leeyefei.github.io/atom.xml" target="_blank">RSS</a>
+    </div>
+  </div>
+</div>
+
+      <div class="main-container">
+        <div class="content-container" data-aos="fade-up">
+          <div class="post-detail">
+            <h2 class="post-title">写作者的三种低成本记录系统</h2>
+            <div class="post-date">2026-10-30</div>
+            
+            <div class="post-content" v-pre>
+<p>我过去五年的笔记软件换了七个。每次迁移都伴随着一种幻觉：只要工具对了，写作就会自然发生。事实是，工具换完之后，我依然什么都写不出来。</p>
+<p>转折点是我意识到：我一直在用一个抽屉装三种完全不同的东西。灵感是碎片，素材是证据，成稿是结论。它们出现的时机不同、生命周期不同、需要的检索方式也不同，混在一个目录里，只会互相淹没。</p>
+<h3>第一层：收集箱（inbox）</h3>
+<p>收集箱只做一件事：在念头消失之前把它留住，不要求完整、不要求通顺、甚至不要求能被别人看懂。它必须足够快，快到不需要决定放在哪里。</p>
+<p>我的收集箱是一个纯文本文件，按日期向下追加。每天最多允许它增长十条，每周日清空一次——清空不是删除，而是做第二层的事。</p>
+<pre><code>## 2026-10-30
+
+- 排版那篇还差一个「字重」的段落，用糊边来举例
+- 「工具抢占注意力就该换掉」这句话想展开成独立一篇
+- 找一下那本研究排版的书，第 4 章有数据</code></pre>
+<h3>第二层：素材卡（notes）</h3>
+<p>清理收集箱时，真正有价值的内容会被拆成一张张卡片，一个文件只讲一件事，文件名就是它的结论。这样做的最大好处是：以后写别的文章时，这些卡片可以被重新组合。</p>
+<ul>
+  <li>一张卡只写一个观点，超过三百字就说明该拆开；</li>
+  <li>卡片里必须留下来源，否则三个月后你不敢引用它；</li>
+  <li>没想清楚的地方，直接标记为「待验证」，不要含糊过去。</li>
+</ul>
+<blockquote><p>笔记的价值不在于记下来，而在于六个月后你还能找到它、还敢用它。</p></blockquote>
+<h3>第三层：草稿（drafts）</h3>
+<p>草稿是唯一被允许「长」的东西。它由一个标题、一段写作意图，以及若干张卡片的文件名组成。开始写之前，先花十分钟把卡片的顺序排好，写作就变成了「把已有的东西连起来」，而不是「面对空白页发明一切」。</p>
+<p>目录结构可以非常简单，甚至不需要任何软件支持：</p>
+<pre><code>notes/
+├── inbox.md            # 收集箱，每周清空
+├── notes/              # 素材卡，一文件一观点
+│   ├── 行高决定中文阅读节奏.md
+│   ├── 伪粗体会让笔画粘连.md
+│   └── 版心宽度与串行率.md
+└── drafts/             # 草稿，允许不完整
+    └── 中文排版笔记.md</code></pre>
+<h3>为什么这三个文件就够了</h3>
+<p>因为它们各自对应一种不同的心理状态：收集时不需要判断，整理时才判断，写作时只需要连接。把这三种状态分开，你的大脑在每一步都不必同时处理两件事。</p>
+<p>这套系统最大的优点不是效率，而是它随时可以扔掉。所有内容都是纯文本，换任何工具都不需要迁移，也不需要导出。写了三年，我没有为它付费过一分钱，也没有因为它丢失过一个字。</p>
+<h3>如果你今天就想开始</h3>
+<p>只需要建一个文件，命名为 <code>inbox.md</code>，然后把此刻脑子里悬着的那件事写进去。不要分类，不要打标签，不要考虑它值不值得写。</p>
+<p>系统是在积累中长出来的，而不是在规划中设计出来的。先有内容，再谈结构。</p>
+            </div>
+
+            
+            <div id="gitalk-container" data-aos="fade-in"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script type="application/javascript">
+
+AOS.init();
+
+var app = new Vue({
+  el: '#app',
+  data: {
+    menuVisible: false,
+  },
+})
+
+</script>
+
+<script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script>
+<script>
+  var gitalk = new Gitalk({
+    clientID: '',
+    clientSecret: '',
+    repo: 'leeyefei.github.io',
+    owner: 'leeyefei',
+    admin: ['leeyefei'],
+    id: (location.pathname).substring(0, 49),
+    distractionFreeMode: false
+  })
+  gitalk.render('gitalk-container')
+</script>
+
+  </body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" >
+
+<title>为什么我把博客搬回了纯静态 | 日照骑行者</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+<link rel="shortcut icon" href="https://leeyefei.github.io/favicon.ico?v=1661091407159">
+<link rel="stylesheet" href="https://leeyefei.github.io/styles/main.css">
+
+  
+    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css" />
+  
+
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+
+
+    <meta name="description" content="用框架搭博客的第五年，我终于承认：我 90% 的时间在维护脚手架，而不是在写作。一次迁移之后，页面加载从 1.2 秒降到 0.2 秒，而我重新开始写东西了。">
+    <meta name="keywords" content="静态站点" />
+  </head>
+  <body>
+    <div id="app" class="main">
+
+      <div class="sidebar" :class="{ 'full-height': menuVisible }">
+  <div class="top-container" data-aos="fade-right">
+    <div class="top-header-container">
+      <a class="site-title-container" href="https://leeyefei.github.io">
+        <img src="https://leeyefei.github.io/images/avatar.png?v=1661091407159" class="site-logo">
+        <h1 class="site-title">日照骑行者</h1>
+      </a>
+      <div class="menu-btn" @click="menuVisible = !menuVisible">
+        <div class="line"></div>
+      </div>
+    </div>
+    <div>
+          <a href="/" class="site-nav">首页</a>
+          <a href="/archives" class="site-nav">归档</a>
+          <a href="/tags" class="site-nav">标签</a>
+          <a href="/post/about" class="site-nav">关于</a>
+    </div>
+  </div>
+  <div class="bottom-container" data-aos="flip-up" data-aos-offset="0">
+    <div class="social-container">
+          <a class="social-link" href="https://leeyefei.github.io" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a class="social-link" href="https://twitter.com/leeyefei" target="_blank">
+            <i class="fab fa-twitter"></i>
+          </a>
+    </div>
+    <div class="site-description">
+      一个爱好骑行的科技粉
+    </div>
+    <div class="site-footer">
+      Powered by <a href="https://leeyefei.github.io" target="_blank">leeyefei</a> | <a class="rss" href="https://leeyefei.github.io/atom.xml" target="_blank">RSS</a>
+    </div>
+  </div>
+</div>
+
+      <div class="main-container">
+        <div class="content-container" data-aos="fade-up">
+          <div class="post-detail">
+            <h2 class="post-title">为什么我把博客搬回了纯静态</h2>
+            <div class="post-date">2026-11-28</div>
+            
+            <div class="post-content" v-pre>
+<p>五年前我开始写博客，选了一套当时最流行的方案：数据库、后台、评论系统、SEO 插件，一应俱全。安装完的那天我很满足，觉得自己终于拥有了一个「正式的」写作空间。后来我才发现，那份满足只持续了四天。</p>
+<h3>一个逐渐变重的博客</h3>
+<p>第二年，主题升级了，插件变得不兼容。第三年，服务器到期，我花了整个周末迁移数据。第四年，评论系统被垃圾信息淹没，我索性关掉了它。每一次打开后台，我都要先处理一件与写作毫无关系的事：更新依赖、修补漏洞、重新配置缓存。</p>
+<p>五年过去，我数了数自己的发布记录：二十七篇。平均每年五篇出头。而在这五年里，我为这个博客修改配置文件的时间，大概足够写完另外二十篇。</p>
+<blockquote><p>一个写作工具的失败，很少是因为它不能写，而是因为它让你在做别的事时也想起来它。</p></blockquote>
+<h3>我真正需要什么</h3>
+<p>重新审视之后，我发现自己对博客的需求其实只有四条：</p>
+<ul>
+  <li>把一段文字变成可读的页面，且排版稳定；</li>
+  <li>能被搜索引擎和分享链接正常打开；</li>
+  <li>十年后仍然打得开，不需要我去维护；</li>
+  <li>打开编辑器到发布，不超过两次操作。</li>
+</ul>
+<p>这四条需求里，没有一条需要数据库，没有一条需要后台，更没有一条需要我每天登录去看「站点健康度」。需要运行时的部分，全部是我自己加上去的负担。</p>
+<h3>迁移之后发生了什么</h3>
+<p>我把文章导出成最朴素的 HTML 和 Markdown，套上一层不到 300 行的样式表，然后把整个目录扔给静态托管。部署过程就是上传文件，没有构建，没有依赖安装。</p>
+<p>数字上的变化很直接：</p>
+<ul>
+  <li>首屏加载从 1.2 秒降到 0.2 秒；</li>
+  <li>页面体积从 780 KB 降到 46 KB；</li>
+  <li>过去的文章全部保住了原始链接。</li>
+</ul>
+<p>但真正的变化不在这里。真正的变化是：我从「要去维护博客」变成了「想写就写」。当发布不需要经过任何流程，写作就不再是一件需要鼓起勇气的事。</p>
+<h3>代价与边界</h3>
+<p>纯静态当然不是没有代价。你需要放弃访客评论（或者另找方案），放弃服务端渲染的个性化，也不能在页面上直接查数据库。对我来说，这些都可以接受。但有一件事必须想清楚：静态站点意味着<strong>所有内容在发布那一刻就已经确定</strong>，任何需要「每次访问都不同」的功能，都会重新把复杂度带回来。</p>
+<p>如果你的文章数量会变多，构建脚本就变得必要了。我的做法是保持极简：</p>
+<pre><code># 把 Markdown 变成 HTML，不装任何插件
+for f in posts/*.md; do
+  pandoc &quot;$f&quot; -o &quot;dist/$(basename &quot;${f%.md}&quot;).html&quot; \
+    --template=tpl.html --standalone
+done
+
+# 整个部署只有一步：同步文件
+rsync -av --delete dist/ server:/var/www/blog/</code></pre>
+<p>服务器上的配置也短得可以背下来。没有反向代理之外的任何中间层，所有的缓存都由文件本身决定：</p>
+<pre><code>server {
+  listen 80;
+  root /var/www/blog;
+  index index.html;
+
+  location / {
+    try_files $uri $uri.html $uri/ =404;
+  }
+
+  # 静态资源缓存一年，内容靠文件名版本控制
+  location ~* \.(css|js|woff2)$ {
+    add_header Cache-Control &quot;public, max-age=31536000, immutable&quot;;
+  }
+}</code></pre>
+<h3>写在最后</h3>
+<p>我并不是在劝所有人都放弃框架。如果你在做需要登录、需要实时更新的产品，静态站点根本不是正确答案。但对于「写下来给人读」这件事，少一层运行时，就少一层会在某个深夜出故障的东西。</p>
+<p>工具的价值，是让注意力回到内容上。当它开始抢占注意力，就该换掉了。</p>
+            </div>
+
+            
+            <div id="gitalk-container" data-aos="fade-in"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script type="application/javascript">
+
+AOS.init();
+
+var app = new Vue({
+  el: '#app',
+  data: {
+    menuVisible: false,
+  },
+})
+
+</script>
+
+<script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script>
+<script>
+  var gitalk = new Gitalk({
+    clientID: '',
+    clientSecret: '',
+    repo: 'leeyefei.github.io',
+    owner: 'leeyefei',
+    admin: ['leeyefei'],
+    id: (location.pathname).substring(0, 49),
+    distractionFreeMode: false
+  })
+  gitalk.render('gitalk-container')
+</script>
+
+  </body>
+</html>

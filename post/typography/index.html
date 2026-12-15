@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" >
+
+<title>中文长文的阅读节奏：从行高到字重 | 日照骑行者</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+<link rel="shortcut icon" href="https://leeyefei.github.io/favicon.ico?v=1661091407159">
+<link rel="stylesheet" href="https://leeyefei.github.io/styles/main.css">
+
+  
+    <link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css" />
+  
+
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+
+
+    <meta name="description" content="中文没有词间空格，阅读的呼吸全靠行高、字距和段间距撑着。这篇文章拆解了六个容易被忽略的排版参数，以及它们各自在什么场景下该调到多少。">
+    <meta name="keywords" content="排版" />
+  </head>
+  <body>
+    <div id="app" class="main">
+
+      <div class="sidebar" :class="{ 'full-height': menuVisible }">
+  <div class="top-container" data-aos="fade-right">
+    <div class="top-header-container">
+      <a class="site-title-container" href="https://leeyefei.github.io">
+        <img src="https://leeyefei.github.io/images/avatar.png?v=1661091407159" class="site-logo">
+        <h1 class="site-title">日照骑行者</h1>
+      </a>
+      <div class="menu-btn" @click="menuVisible = !menuVisible">
+        <div class="line"></div>
+      </div>
+    </div>
+    <div>
+          <a href="/" class="site-nav">首页</a>
+          <a href="/archives" class="site-nav">归档</a>
+          <a href="/tags" class="site-nav">标签</a>
+          <a href="/post/about" class="site-nav">关于</a>
+    </div>
+  </div>
+  <div class="bottom-container" data-aos="flip-up" data-aos-offset="0">
+    <div class="social-container">
+          <a class="social-link" href="https://leeyefei.github.io" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a class="social-link" href="https://twitter.com/leeyefei" target="_blank">
+            <i class="fab fa-twitter"></i>
+          </a>
+    </div>
+    <div class="site-description">
+      一个爱好骑行的科技粉
+    </div>
+    <div class="site-footer">
+      Powered by <a href="https://leeyefei.github.io" target="_blank">leeyefei</a> | <a class="rss" href="https://leeyefei.github.io/atom.xml" target="_blank">RSS</a>
+    </div>
+  </div>
+</div>
+
+      <div class="main-container">
+        <div class="content-container" data-aos="fade-up">
+          <div class="post-detail">
+            <h2 class="post-title">中文长文的阅读节奏：从行高到字重</h2>
+            <div class="post-date">2026-11-16</div>
+            
+            <div class="post-content" v-pre>
+<p>英文排版里，词的边界本身就是节奏：空格把句子切成一节一节，眼睛有明确的落脚点。中文没有这个便利。字与字紧密排列成一个均匀的灰块，读者的眼睛很容易在同一行里迷路，也很容易在段与段之间失去方向。</p>
+<p>所以中文长文的可读性，几乎完全由几个看不见的参数决定。它们单看都很小，叠加起来却决定了读者愿不愿意读完第二屏。</p>
+<h3>一、字号：正文的最低门槛</h3>
+<p>桌面端正文低于 16px，长时间阅读就会明显吃力；移动端由于观看距离更近， 16px 到 17px 是比较稳妥的区间。真正需要注意的是不要把字号和视觉重量混为一谈：很多页面为了显得精致把字号压到 14px，再用加粗来补偿，结果是密密麻麻的黑点。</p>
+<h3>二、行高：中文的呼吸</h3>
+<p>这是最容易被低估的参数。英文正文常见 1.5 倍行高就够，中文通常需要 1.7 到 2.0。原因很简单：汉字是方块，视觉高度大，行与行之间如果没有足够留白，上下两行会连成一片灰。我的经验值如下：</p>
+<ul>
+  <li>正文 17px，行高 1.95，用于长文；</li>
+  <li>正文 15px，行高 1.75，用于列表和说明；</li>
+  <li>标题行高 1.3 到 1.45，字数越少行高越紧。</li>
+</ul>
+<h3>三、版心宽度：每行的字数上限</h3>
+<p>中文一行如果超过 40 个字，眼睛从行末折返到行首时容易串行。比较舒适的区间是每行 28 到 36 个字，换算成像素大约在 620px 到 760px 之间。这也是为什么新闻类网站常用 700px 左右的正文容器。</p>
+<blockquote><p>版心越宽，看起来越「大气」；但读者读下去的比例，往往是窄版心更高。</p></blockquote>
+<h3>四、段落间距：比行高更有力的分隔</h3>
+<p>很多样式表只设置了行高，段落之间靠 <code>&lt;p&gt;</code> 的默认外边距撑开，结果段落分隔感很弱。中文段落通常没有首行缩进的现代排版里，段间距应该明显大于行高：行高 1.95 时，段间距给到 1.4 到 1.6 个字号，读者才能一眼看出「这里换段了」。</p>
+<h3>五、字距：只在标题上做文章</h3>
+<p>正文字距不要动，任何正负字距都会破坏汉字的均匀排列。但大标题可以稍微增加字距（0.01em 到 0.04em），让每个字站得更开一些，气质立刻不同。这是一个几乎零成本、但效果很明显的手法。</p>
+<h3>六、字重：别用加粗代替层级</h3>
+<p>中文的加粗在低分辨率屏幕上糊成一团，尤其当字体本身没有真正的字重变体时，浏览器会做「伪粗体」，笔画粘连严重。更好的做法是：标题用字号和留白建立层级，正文里需要强调时，用颜色或下划线，而不是加粗。</p>
+<h3>把参数写下来</h3>
+<p>这套数值可以直接抄，也可以按自己的阅读习惯微调：</p>
+<pre><code>.article-body {
+  font-size: 17px;
+  line-height: 1.95;
+  max-width: 44em;        /* 约 34 个汉字一行 */
+  letter-spacing: 0.01em;
+}
+
+.article-body p {
+  margin: 0 0 1.5em;      /* 段间距明显大于行高 */
+}
+
+.article-body h2 {
+  font-size: 26px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  margin: 2.2em 0 0.7em;  /* 标题上方留白是下方的三倍 */
+}
+
+h1, h2, h3 {
+  font-weight: 600;       /* 避免 700 在中文里糊边 */
+}</code></pre>
+<h3>最后一件小事</h3>
+<p>排版不是装饰，它是文章的一部分。同一段文字，换一套数值，读者的耐心可能相差一倍。而这些参数一旦确定，就几乎不需要再动——这大概是写作之外，唯一值得认真做一次的事情。</p>
+            </div>
+
+            
+            <div id="gitalk-container" data-aos="fade-in"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script type="application/javascript">
+
+AOS.init();
+
+var app = new Vue({
+  el: '#app',
+  data: {
+    menuVisible: false,
+  },
+})
+
+</script>
+
+<script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script>
+<script>
+  var gitalk = new Gitalk({
+    clientID: '',
+    clientSecret: '',
+    repo: 'leeyefei.github.io',
+    owner: 'leeyefei',
+    admin: ['leeyefei'],
+    id: (location.pathname).substring(0, 49),
+    distractionFreeMode: false
+  })
+  gitalk.render('gitalk-container')
+</script>
+
+  </body>
+</html>
